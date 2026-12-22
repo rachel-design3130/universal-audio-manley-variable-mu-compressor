@@ -62,3 +62,4 @@ Set the input gain by ear, not by the meter, and keep the stereo link engaged fr
 Universal Audio and Manley are trademarks of their respective owners. The Variable Mu name and circuit design belong to Manley Laboratories. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:434be27c26 -->
+
